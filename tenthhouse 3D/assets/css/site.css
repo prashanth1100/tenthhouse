@@ -1339,3 +1339,42 @@ body:not(.has-hero) main { padding-top: 96px; }
   .camp--a { aspect-ratio: 4 / 5; }
   .camp--c, .camp--d { grid-column: auto; aspect-ratio: 3 / 4; }
 }
+
+/* ---------- footer socials ---------- */
+.fsocial { flex-wrap: wrap; }
+.site-footer .ffollow { margin-top: var(--s-6); }
+
+/* ---------- testimonials: long reviews read comfortably ---------- */
+.tst__item.is-mid blockquote { font-size: clamp(1.15rem, .95rem + .8vw, 1.6rem); max-width: 52ch; }
+.tst__item.is-long blockquote { font-size: clamp(1rem, .9rem + .45vw, 1.25rem); line-height: 1.65; max-width: 68ch; }
+
+/* ---------- blog ---------- */
+.post-list { display: grid; gap: var(--s-8); }
+.post-card { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(24px, 4vw, 64px); align-items: center; }
+.post-card__media { display: block; border-radius: 22px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--paper-2); }
+.post-card__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transition: transform 1.2s var(--ease); }
+.post-card:hover .post-card__media img { transform: scale(1.04); }
+.post-card h2 { font-size: clamp(1.8rem, 1.2rem + 2vw, 3rem); margin: var(--s-3) 0 var(--s-4); }
+.post-card h2 a { text-decoration: none; color: inherit; }
+.post-card p { margin-bottom: var(--s-5); }
+@media (max-width: 860px) { .post-card { grid-template-columns: 1fr; } }
+
+.post__head { padding-block: clamp(72px, 7vw, 120px) clamp(32px, 3vw, 48px); max-width: 980px; }
+.post__back { display: inline-flex; margin-bottom: var(--s-6); }
+.post__head h1 { font-size: clamp(2.3rem, 1.3rem + 3.6vw, 4.6rem); margin-top: var(--s-4); }
+.post__media { margin: 0 auto; border-radius: 24px; overflow: hidden; aspect-ratio: 16 / 9; max-width: 1200px; padding: 0; }
+.post__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.post__body { max-width: 68ch; margin: 0 auto; padding-block: var(--s-8) var(--section); font-size: 1.125rem; line-height: 1.85; }
+.post__body p { margin: 0 0 1.4em; color: var(--ink); }
+.post__body p:first-child::first-letter { float: left; font-size: 4.2em; line-height: .82; font-weight: 700; margin: .06em .1em 0 0; color: var(--accent-ink); }
+.post__share { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-6); align-items: center; border-top: 1px solid var(--line); padding-top: var(--s-5); margin-top: var(--s-7); font-weight: 600; }
+.post__share span { color: var(--ink-soft); font-weight: 500; }
+.post__share a { color: var(--accent-ink); text-decoration: none; }
+.tst__item { align-self: center; }
+
+/* header: 7 links fit on smaller laptops */
+@media (min-width: 1024px) and (max-width: 1240px) {
+  .nav-main a { padding: 0 11px; letter-spacing: .08em; }
+  .brand span { display: none; }
+  .header-cta { white-space: nowrap; }
+}
